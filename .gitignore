@@ -1,0 +1,15 @@
+# Recreated by hw/scripts/create_project.tcl. Check in the Tcl, the XDC,
+# and the C sources, not a generated Vivado or Vitis project.
+hw/vivado/
+
+# Vivado / Vitis output
+*.jou
+*.log
+*.str
+*.xsa
+*.bit
+*.ltx
+.Xil/
+.cache/
+NA/
+vitis_workspace/
